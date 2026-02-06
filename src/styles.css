@@ -1,0 +1,272 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+}
+
+nav{
+  width: 100%;
+  height: 7vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1f1f1f;
+}
+
+.navbar-user{
+  width: 20%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 10px;
+  margin-left: 20px;
+}
+
+.navbar-searchInput{
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 20px;
+}
+
+.navbar-searchInput input{
+  width: 100%;
+  height: 30px;
+  border-radius: 5px;
+  border: none;
+  padding-left: 10px;
+}
+
+.content{
+  width: 100%;
+  height: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: stretch;
+  flex-direction: row;
+}
+
+.list{
+  width: 70%;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  justify-content: stretch;
+  align-items: stretch;
+  overflow-y: auto;
+}
+
+.list::-webkit-scrollbar {
+  width: 8px;
+  background-color: #1a1a1a;
+}
+
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead{
+  background-color: #1a1a1a;
+}
+
+table th, table td{
+  padding: 10px;
+  text-align: left;
+  /* border-bottom: 1px solid #ddd; */
+}
+
+tbody tr:hover{
+  cursor: pointer;
+  opacity: 0.9;
+}
+
+.mini-cover{
+  width: 50px;
+  height: 50px;
+  border-radius: 5px;
+}
+
+.details{
+  width: 30%;
+  height: 100%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #1f1f1f;
+}
+
+.details-title-nowPlaying{
+  width: 100%;
+  height: 10%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  font-size: 24px;
+  font-weight: bold;
+  padding-left: 20px;
+  background-color: #1f1f1f;
+}
+
+.details-img{
+  width: 100%;
+  height: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.details-img img{
+  width: 90%;
+  height: 100%;
+  display: block;
+  border-radius: 100%;
+  background-color: black;
+  padding: 15px;
+  transform-origin: 50% 50%;
+  animation: spin 6s linear infinite;
+  animation-play-state: paused;
+}
+
+.details-img.is-playing img{
+  animation-play-state: running;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.details-info{
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  flex-direction: column;
+  gap: 5px;
+  padding-left: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+footer{
+  width: 100%;
+  height: 12vh;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  background-color: #1f1f1f;
+  color: #f6f6f6;
+  gap: 20px;
+}
+
+.footer-song{
+  width: 20%;
+  height: 100%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 10px;
+  margin-left: 10px;
+}
+
+.footer-song img{
+  width: 60px;
+  height: 60px;
+  border-radius: 5px;
+  padding-top: 5px;
+}
+
+.footer-controls{
+  width: 60%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.controls-buttons{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.controls-buttons i{
+  font-size: 25px;
+}
+
+.controls-buttons i:hover{
+  cursor: pointer;
+  opacity: 0.9;
+}
+
+.controls-timeline{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.controls-timeline input{
+  flex: 1;
+  min-width: 0;
+}
+
+.footer-volume{
+  width: 20%;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 10px;
+  margin-right: 10px;
+}
+
+.footer-volume input{
+  width: 100px;
+}
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #f6f6f6;
+    background-color: #2f2f2f;
+  }
+
+  a:hover {
+    color: #24c8db;
+  }
+
+  input,
+  button {
+    color: #ffffff;
+    background-color: #0f0f0f98;
+  }
+  button:active {
+    background-color: #0f0f0f69;
+  }
+}

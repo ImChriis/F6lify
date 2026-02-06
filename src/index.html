@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./styles.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <script type="module" src="./main.js"></script>
+  <title>F6lify</title>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div class="navbar-user">
+        <div class="user-logo">
+          <img src="./assets/javascript.svg" alt="">
+        </div>
+        <span class="navbar-username">Chris</span>
+      </div>
+
+      <div class="navbar-searchInput">
+        <input type="text" placeholder="Buscar">
+      </div>
+    </nav>
+
+    <div class="content">
+      <div class="list">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Cover</th>
+              <th>Título</th>
+              <th>Artista</th>
+              <th>Álbum</th>
+              <th><i class='bx bx-time'></i></th>
+            </tr>            
+          </thead>
+          <tbody id="data"></tbody>
+        </table>
+      </div>
+
+      <div class="details">
+        <div class="details-title-nowPlaying">
+          <span>Now Playing</span>
+        </div>
+
+        <div class="details-img" id="details-img"> </div>
+
+        <div class="details-info" id="details-info">
+
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="footer-song">
+        <div class="song-img" id="song-img"> </div>
+
+        <!-- <div class="song-info">
+          <span class="song-title">JavaScript</span>
+          <span class="song-artist">Language</span>
+        </div> -->
+      </div>
+
+      <div class="footer-controls">
+        <div class="controls-buttons">
+        <i class='bx bx-shuffle' id="shuffle"></i>
+        <i class='bx bx-skip-previous' id="skip-previous"></i>
+        <i class='bx bx-play-circle' id="play-pause"></i>
+        <i class='bx bx-skip-next' id="skip-next"></i>
+        <i class='bx bx-repeat' id="repeat"></i>
+      </div>
+
+        <div class="controls-timeline">
+          <span class="current-time">0:00</span>
+          <input type="range" min="0" max="100" value="0" class="range">
+          <span class="total-time">3:45</span>
+        </div>
+      </div>
+
+      <div class="footer-volume">
+        <i class='bx bx-volume-full'></i>
+        <input type="range" min="0" max="100" value="70">
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
